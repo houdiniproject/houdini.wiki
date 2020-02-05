@@ -1,6 +1,6 @@
 # Google Summer of Code project ideas:
 
-Please do join us on zulip. Each of these projects has already a mentor, and most have a "beta-tester" not for profit that will bring the end user perspective.
+Please do join us on [Zulip](https://houdini.zulipchat.com). Each of these projects has already a mentor, and most have a "beta-tester" not for profit that will bring the end user perspective.
 
 If you want to work on something but don't find it there (eg. bitcoin?), feel free to suggest it in our chat, we are open to new ideas and if we can find a mentor willing to take on your project, you will make it happen!
 
