@@ -19,7 +19,7 @@ As per our standard, it will use React Hooks and the Material UI React Library.
 A lot of tiny differences can have a big impact. What default amounts to display for instance? $5, 10, 20 and 50? or $3, 10, 42, 100? 
 Each fundraiser will have a lot of definitive opinions about it. Your project is to allow to test the two versions and compare. Which one works best? not based on how convincing the arguments of the fundraiser, but on how much real money is given by real users.
 
-Not only will you improve the money raised, but also save hours/days/weeks of discussions about which alternatives is better ;)
+Not only will you improve the money raised, but also save hours/days/weeks of discussions about which alternative is better ;)
 
 ## Paypal support
 
