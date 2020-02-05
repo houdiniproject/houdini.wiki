@@ -2,9 +2,9 @@
 
 Please do join us on zulip. Each of these projects has already a mentor, and most have a "beta-tester" not for profit that will bring the end user perspective.
 
-If you want to work on something but don't find it there (eg. bitcoin?), feel free to suggest it in the forum, we are open to new ideas and if we can find a mentor willing to take on your project, you will make it happen!
+If you want to work on something but don't find it there (eg. bitcoin?), feel free to suggest it in our chat, we are open to new ideas and if we can find a mentor willing to take on your project, you will make it happen!
 
-These project ideas are not detailed enough in this document. It's on purpose, one of the goal as a student is that you understand better the need and help specify it. We will work together (and some projects have a longer specification or event prototypes), but you will need to actively reach out to the community and shape the project together based on your existing skills and experience.
+These project ideas are not detailed enough in this document. It's on purpose, one of your goal as a student is that you understand better the need and help specify it. We will work together (and some projects have already a longer specification or even a prototype), but you will need to actively reach out to the community and shape the project together based on your existing skills and experience.
 
 ## New donation widget using React
 
@@ -12,7 +12,7 @@ Currently the donation widget for Houdini uses a custom, difficult to use Javasc
 
 The student will be expected to rewrite the donation widget using React. Part of the work of the project is meeting with community members to fully define the requirements of the widget, but featurewise, we can "simply" clone the [existing widget](https://cc.wemove.eu/nonprofits/5/donate?locale=en) .  
 
-As per our standard, it use React Hooks and the Material UI React Library.
+As per our standard, it will use React Hooks and the Material UI React Library.
 
 ## A/B testing of widgets
 
