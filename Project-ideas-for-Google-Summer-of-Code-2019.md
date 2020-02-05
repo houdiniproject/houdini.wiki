@@ -23,13 +23,15 @@ Not only will you improve the money raised, but also save hours/days/weeks of di
 
 ## Paypal support
 
-So far, we offer stripe (credit card) and sepa (collect the IBAN). adding paypal would increase the donations from potential donors that prefer to use paypal instead of entering their CC.
+So far, we offer stripe (credit card) and sepa (collect the IBAN). Adding Paypal would increase the donations from potential donors that prefer to use Paypal instead of entering their CC. 
 
 ## Enable other payment methods on stripe
 
-Stripe allows other payment methods than credit card (some are country specific, like iDEAL in the Netherland or ACH in the US). It will help getting new donations 
+Stripe allows other payment methods than credit card (some are country specific, like iDEAL in the Netherland or ACH in the US). It will help getting new donations from a different set of countries as well as well as make Houdini useful to different nonprofits in those countries.
 
 ## Webhooks/event support
+
+One way to make Houdini more useful is to automate the process of sharing data between different platforms. Right now, there's not a standard way for object changes on Houdini (a payment created, supporter created, payment refunded, etc) to trigger an action. As an example, imagine the usefulness of a new payment in Houdini automatically creating a new payment record in Quickbooks. This project will require collaboration between the student and the community to finalize an useful event model, a way for nonprofit and instance owners to set and manage webhooks and an integration between Houdini and a service. Depending on how fast work is completed, additional integrations can be created.
 
 ## Better datavizualisation
 
