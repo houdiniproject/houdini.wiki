@@ -6,6 +6,18 @@ If you want to work on something but don't find it there (eg. bitcoin?), feel fr
 
 These project ideas are not detailed enough in this document. It's on purpose, one of your goal as a student is that you understand better the need and help specify it. We will work together (and some projects have already a longer specification or even a prototype), but you will need to actively reach out to the community and shape the project together based on your existing skills and experience.
 
+## In-software widget management
+**Description**: Currently, users of Houdini have to include the options for their widget in their widget declaration. As an example, if they want the widget's donations to be associated with a particular campaign, they put that in the HTML of the page they want to add the widget. While this has worked relatively well, it does have some drawbacks: 
+
+* If a nonprofit has a lot of different widgets and want to modify all of them, they need to find every place they have the widget and modify it.
+* If a non-technical user wants to make a simple modification, such as changing what the suggested donation amounts are, they are forced to look into the HTML of their own site's webpage.
+
+This project flips this design on its head. A nonprofit user could use a management interface for creating and managing all of the widgets on Houdini. While the basic widget inclusion and identifier code would still need to be included on their website, the details could be easily managed by non-technical users.
+
+Per our standards, the UI for this project will be created using React Hooks and Material UI.
+
+Requirements: Javascript/Typescript, React (strongly recommended), HTML/CSS, a focus on usability
+
 ## New donation widget using React
 **Description:** Currently the donation widget for Houdini uses a custom, difficult to use Javascript framework. This makes improvements to the donation widget extremely difficult. Replacing the donation widget with a React-based donation widget.
 
